@@ -1,5 +1,5 @@
 ```yml
-# Espanso minimised variables used in a list Form
+# Espanso minimised variables used in a dynamic list Form
 # https://onlineyamltools.com/minify-yaml is helpful
 
   - trigger: :td1
