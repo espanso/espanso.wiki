@@ -1,9 +1,13 @@
+# Heading 1
+
 <details>
   <summary>Code examples</summary>
 
 *   <a href='https://github.com/espanso/espanso/wiki/A-compact-way-of-listing-multiple-variables-for-e.g.-a-list-form.'>A snippet</a>
 </details>
 
+
+## Heading 2
 <details>
   <summary>Test pages</summary>
 
