@@ -1,1 +1,1 @@
-What does this do? 
+What can we use this footer for? 
